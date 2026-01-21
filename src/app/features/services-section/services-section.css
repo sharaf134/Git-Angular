@@ -1,0 +1,43 @@
+mat-card {
+  opacity: 0;
+  transform: translateY(450px);
+  box-shadow: 0 0 130px 55px rgba(37, 99, 235, 0.25) !important;
+  animation: fixedSizeDramatic linear both;
+  animation-timeline: view();
+  animation-range: entry 0% cover 65%;
+}
+
+@keyframes fixedSizeDramatic {
+  0% {
+    opacity: 0;
+    transform: translateY(450px);
+    box-shadow: 0 0 130px 55px rgba(37, 99, 235, 0.35);
+  }
+  25% {
+    opacity: 0.4;
+    transform: translateY(337px);
+    box-shadow: 0 0 97px 41px rgba(37, 99, 235, 0.35);
+  }
+  50% {
+    opacity: 0.7;
+    transform: translateY(225px);
+    box-shadow: 0 0 65px 27px rgba(37, 99, 235, 0.35);
+  }
+  75% {
+    opacity: 0.9;
+    transform: translateY(112px);
+    box-shadow: 0 0 32px 14px rgba(37, 99, 235, 0.35);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    box-shadow: 0 0 0 0 rgba(37, 99, 235, 0) !important;
+  }
+}
+section{  box-shadow: 0 0 25px 5px rgba(59, 130, 246, 0.3) !important;
+  transition: box-shadow 0.3s ease !important;
+}
+
+section:hover {
+  box-shadow: 0 0 35px 10px rgba(59, 130, 246, 0.4) !important;
+}

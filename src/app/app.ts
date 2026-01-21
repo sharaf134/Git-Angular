@@ -1,12 +1,18 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component, signal, ViewEncapsulation } from '@angular/core';
+
+import { Navbar } from "./shared/navbar/navbar";
+import { MaterialModule } from './meterial/meterial-module';
+import { HeroSection } from "./features/hero-section/hero-section";
+import { ServicesSection } from "./features/services-section/services-section";
+
+
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [MaterialModule, Navbar, HeroSection, ServicesSection],
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrl: './app.css',
 })
 export class App {
-  protected readonly title = signal('app2');
+  protected readonly title = signal('homework_app');
 }

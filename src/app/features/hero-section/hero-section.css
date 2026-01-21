@@ -1,0 +1,43 @@
+html{scrollbar-behavior:smooth;}
+.hero-container {
+  margin: 20px;
+  padding: 20px;
+}
+
+.hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap; /* لجعلها responsive على الشاشات الصغيرة */
+}
+
+.text {
+  flex: 1 1 300px; /* يكبر ويصغر حسب المساحة */
+  margin-right: 20px;
+}
+
+.buttons button {
+  margin-right: 10px;
+}
+
+.image img {
+  width: 300px;
+  max-width: 100%;
+  border-radius: 10px;
+}
+/* ظل متساوي من جميع الجوانب */
+mat-card {
+  box-shadow: 0 0 25px 5px rgba(59, 130, 246, 0.35) !important;
+  transition: box-shadow 0.3s ease !important;
+}
+
+mat-card:hover {
+  box-shadow: 0 0 35px 10px rgba(59, 130, 246, 0.35) !important;
+}
+#img{ box-shadow: 0 0 25px 5px rgba(64,224,208,1) !important;
+  transition: box-shadow 0.3s ease !important;
+
+}
+#img:hover{
+  box-shadow: 0 0 35px 10px rgba(64,224,208,1) !important;
+}
